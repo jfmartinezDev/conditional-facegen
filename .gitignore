@@ -1,0 +1,13 @@
+data/ffhq-dataset-v2.json
+data/ffhq_512_images.zip
+
+/venv/
+/api/img_gen/__pycache__/
+/api/img_gen/services/__pycache__/
+/api/img_gen/static/__pycache__/
+/api/img_gen/data_transfer_objects/__pycache__/
+/api/img_gen/storage/*.png
+/api/img_gen/storage/*.jpg
+/api/img_gen/storage/*.jpeg
+.DS_Store
+
